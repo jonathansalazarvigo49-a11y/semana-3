@@ -1,0 +1,7 @@
+C:\Users\UCLAB804\source\repos\clase semana 3\clase semana 3\bin\Debug\clase semana 3.exe.config
+C:\Users\UCLAB804\source\repos\clase semana 3\clase semana 3\bin\Debug\clase semana 3.exe
+C:\Users\UCLAB804\source\repos\clase semana 3\clase semana 3\bin\Debug\clase semana 3.pdb
+C:\Users\UCLAB804\source\repos\clase semana 3\clase semana 3\obj\Debug\clase semana 3.csproj.AssemblyReference.cache
+C:\Users\UCLAB804\source\repos\clase semana 3\clase semana 3\obj\Debug\clase semana 3.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB804\source\repos\clase semana 3\clase semana 3\obj\Debug\clase semana 3.exe
+C:\Users\UCLAB804\source\repos\clase semana 3\clase semana 3\obj\Debug\clase semana 3.pdb
